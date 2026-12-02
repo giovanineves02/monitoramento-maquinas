@@ -1,0 +1,248 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "Monitoramento de Máquinas",
+  "dateExported": "2026-12-02T12:10:14.988Z",
+  "version": "1.2",
+  "folders": [],
+  "requests": [
+    {
+      "_id": "req-0001-76e93269",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "01 GET Página inicial",
+      "url": "{{baseUrl}}/",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0002-e0db9418",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "02 GET Status",
+      "url": "{{baseUrl}}/status",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0003-58088b9c",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "03 GET Versão",
+      "url": "{{baseUrl}}/versao",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0004-cf26c6ef",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "04 GET Listar máquinas",
+      "url": "{{baseUrl}}/maquinas",
+      "method": "GET",
+      "sortNum": 40000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0005-948e4807",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "05 POST Cadastrar máquina",
+      "url": "{{baseUrl}}/maquinas/cadastro",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Máquina CNC 05\",\n  \"tipo\": \"CNC\",\n  \"setor\": \"Usinagem\",\n  \"status\": \"em operação\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "req-0006-8e2e27ab",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "06 GET Máquina por ID",
+      "url": "{{baseUrl}}/maquinas/3",
+      "method": "GET",
+      "sortNum": 60000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0007-c065dbb5",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "07 PUT Atualizar máquina",
+      "url": "{{baseUrl}}/maquinas/3",
+      "method": "PUT",
+      "sortNum": 70000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Máquina CNC 05\",\n  \"tipo\": \"CNC\",\n  \"setor\": \"Usinagem\",\n  \"status\": \"em manutenção\"\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "req-0008-f2af5f79",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "08 POST Registrar produção",
+      "url": "{{baseUrl}}/producao",
+      "method": "POST",
+      "sortNum": 80000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"maquinaId\": 1,\n  \"consumoKw\": 12.5,\n  \"horarioAcionamento\": \"08:30\",\n  \"pecasProduzidas\": 150\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "req-0009-370aae0b",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "09 GET Listar produção",
+      "url": "{{baseUrl}}/producao",
+      "method": "GET",
+      "sortNum": 90000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0010-adb09ad0",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "10 PUT Atualizar produção",
+      "url": "{{baseUrl}}/producao/3",
+      "method": "PUT",
+      "sortNum": 100000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"maquinaId\": 1,\n  \"consumoKw\": 15,\n  \"horarioAcionamento\": \"09:00\",\n  \"pecasProduzidas\": 200\n}",
+        "form": []
+      },
+      "tests": []
+    },
+    {
+      "_id": "req-0011-2fb2bb6a",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "11 GET Histórico da máquina 1",
+      "url": "{{baseUrl}}/maquinas/1/historico",
+      "method": "GET",
+      "sortNum": 110000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0012-ad7d505e",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "12 DELETE Remover produção",
+      "url": "{{baseUrl}}/producao/3",
+      "method": "DELETE",
+      "sortNum": 120000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0013-a35a2c43",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "13 DELETE Remover máquina",
+      "url": "{{baseUrl}}/maquinas/3",
+      "method": "DELETE",
+      "sortNum": 130000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req-0014-e42f81d4",
+      "colId": "col-maquinas",
+      "containerId": "",
+      "name": "14 GET Máquina inexistente (404)",
+      "url": "{{baseUrl}}/maquinas/3",
+      "method": "GET",
+      "sortNum": 140000,
+      "created": "2026-12-02T12:10:14.988Z",
+      "modified": "2026-12-02T12:10:14.988Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    }
+  ],
+  "settings": {
+    "envId": "col-maquinas-env"
+  }
+}

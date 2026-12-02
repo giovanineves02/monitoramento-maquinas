@@ -23,16 +23,16 @@ jobs:
           cache: maven
 
       - name: 3. Instalar dependências com Maven
-        run: mvn -B dependency:resolve
+        run: mvn -B -U dependency:resolve
 
       - name: 4. Compilar a aplicação Spring Boot
-        run: mvn -B compile
+        run: mvn -B -U compile
 
       - name: 5. Executar testes automatizados (JUnit 5 + MockMvc)
-        run: mvn -B test
+        run: mvn -B -U test
 
       - name: 6. Gerar o arquivo JAR
-        run: mvn -B package -DskipTests
+        run: mvn -B -U package -DskipTests
 
       - name: 7. Publicar relatório dos testes
         if: always()
