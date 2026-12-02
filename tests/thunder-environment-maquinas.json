@@ -1,0 +1,13 @@
+{
+  "client": "Thunder Client",
+  "envName": "Máquinas - Local",
+  "dateExported": "2026-12-02T12:10:14.988Z",
+  "version": "1.2",
+  "_id": "col-maquinas-env",
+  "data": [
+    {
+      "name": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ]
+}
